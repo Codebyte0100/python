@@ -1,2 +1,2 @@
 # python
-This is python progran that input an integer and give me result whether given integer is "Even"/"Odd"
+This is python program that inputs an integer and give me result whether given integer is "Even"/"Odd"
